@@ -30,7 +30,9 @@ for apk in "$@"; do
   check "no dependency-info blob (dependencies.pb)" '! unzip -l "$apk" | grep -q "dependencies.pb"'
   check "no Google Play services / Firebase / ML Kit classes" \
     '! unzip -p "$apk" "classes*.dex" 2>/dev/null | strings | grep -Eq "com/google/(android/gms|firebase|mlkit)"'
-  check "no native libraries bundled (all code is open Kotlin/Java)" '! unzip -l "$apk" | grep -q "\.so$"'
+  # Native code is allowed only from the AndroidX libraries we use (Apache-2.0, see THIRD_PARTY.md).
+  check "native libraries are only the documented AndroidX ones" \
+    '! unzip -l "$apk" | grep "\.so$" | awk "{print \$4}" | sed "s#.*/##" | sort -u | grep -vxE "libandroidx.graphics.path.so|libimage_processing_util_jni.so|libsurface_util_jni.so" | grep -q .'
   badging="$("$AAPT2" dump badging "$apk" 2>/dev/null | sed -n 1p)"
   echo "  info  $badging"
 done
