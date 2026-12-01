@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- Adaptive icons must live in -v26: aapt2 won't resolve a bare `anydpi` folder, even though minSdk is 26. -->
+    <issue id="ObsoleteSdkInt" severity="ignore" />
+    <!-- showWhenLocked/turnScreenOn are API 27 manifest attributes; API 26 is covered by window flags in showOverLockScreen(). -->
+    <issue id="UnusedAttribute" severity="ignore" />
+    <!-- Pure style preference. -->
+    <issue id="UseKtx" severity="ignore" />
+    <!-- The Gradle/AGP/library "newer version available" nags are handled by Dependabot, not lint. -->
+    <issue id="GradleDependency" severity="ignore" />
+    <issue id="AndroidGradlePluginVersion" severity="ignore" />
+</lint>

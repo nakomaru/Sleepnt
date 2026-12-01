@@ -1,0 +1,39 @@
+Sleepn't is an alarm clock for people who sleep through alarms. It doesn't stop ringing until you've proven you're awake, and then it checks again a few minutes later. No ads, no accounts, no internet permission at all.
+
+<b>Wake-up missions you can chain</b>
+Build a chain of missions, repeat each one, and set a difficulty for every step. Chains can run in your order, shuffled, or easy-to-hard (gentlest first, hardest last, ties in random order). Every snooze makes the chain harder.
+• Math, typing, shake the phone, memory pattern
+• Walk a number of steps
+• Get somewhere bright (light sensor)
+• Scan a QR code or barcode you stuck somewhere (the bathroom mirror!)
+• Say a phrase out loud (on-device speech recognition)
+• Photograph a spot, then find it again with the camera
+
+<b>Quick games as missions</b>
+Whack-a-Zombie, Brick Breaker, Flappy Bat, Fruit Catch, Meteor Dodge, Beat Tap (rhythm), Trench Cannon, Tilt Maze, Quick Draw, Lights Out, Color Clash, Pair Up, Odd One Out, Number Rush, Stop the Needle, plus spaceship-chore tasks: fix the wires and swipe the card. All drawn in code. No downloads.
+
+<b>Nightmare Survivors</b>
+A bite-sized survival roguelite: steer, and your weapons fire themselves. Collect XP, pick upgrades, beat a boss. Pick a character and a stage and see how long you last.
+
+<b>Wake check</b>
+After you dismiss the alarm, a few minutes later you get a light vibration and a screen with one button. Don't press it in time and the alarm rings again, with no snoozing.
+
+<b>Guard and oath</b>
+A guarded alarm can't be edited, disabled or deleted shortly before it rings. If you really mean it, swear a long random oath (typed or dictated; typos forgiven) to get past the guard, or to skip a wake check.
+
+<b>The details you'd expect</b>
+• Snooze length, maximum count, shrinking snoozes, or a mission to snooze
+• Pick your own music files, shuffle, or system sounds
+• Enforced alarm volume (it snaps back up) with a gradual fade-in
+• Vibration patterns, pre-alarm notification with a Skip button
+• Wake-up history
+• Five app icons to choose from
+• Missions tab: switch off the missions and games you don't want
+• Five app icons to choose from
+• A reliability checklist and a "ring a test alarm" button
+
+<b>Honest limits</b>
+Android won't let any app block the power button or stop you from uninstalling. Sleepn't makes going back to sleep inconvenient, not impossible. Some phone makers kill background apps aggressively; the app tells you which settings to change.
+
+<b>Privacy</b>
+Everything stays on your phone. There is no internet permission, no analytics and no tracking.

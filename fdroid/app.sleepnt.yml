@@ -1,0 +1,32 @@
+# Draft metadata for https://gitlab.com/fdroid/fdroiddata  (file: metadata/app.sleepnt.yml)
+# Submit as a merge request once the repository has its permanent home; replace the two TODO URLs.
+Categories:
+  - Time
+License: GPL-3.0-or-later
+AuthorName: TODO
+SourceCode: https://github.com/TODO/sleepnt        # TODO: final repository URL
+IssueTracker: https://github.com/TODO/sleepnt/issues
+Changelog: https://github.com/TODO/sleepnt/blob/HEAD/CHANGELOG.md
+
+AutoName: Sleepn't
+
+RepoType: git
+Repo: https://github.com/TODO/sleepnt.git
+
+Builds:
+  - versionName: 0.2.0
+    versionCode: 2
+    commit: v0.2.0
+    subdir: app
+    gradle:
+      - yes
+    # The build needs compileSdk 37.1 and Java 17+ (Gradle 9.9 / AGP 9.5).
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+UpdateCheckData: app/build.gradle.kts|versionCode = (\d+)|.|versionName = "([\d.]+)"
+CurrentVersion: 0.2.0
+CurrentVersionCode: 2
+
+# No anti-features expected: no network access, no tracking, no non-free dependencies or assets.
+# Run scripts/verify-fdroid.sh on the release APK to re-check this before each submission.

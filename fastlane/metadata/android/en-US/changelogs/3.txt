@@ -1,0 +1,1 @@
+Sleepn't 0.2.1: tabs, a Missions page to switch missions and games on or off, the unlock system is gone, cleaner settings and controls, voice missions fall back to typing, built-in sentences for typing and voice.
